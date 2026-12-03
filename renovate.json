@@ -38,14 +38,16 @@
       "matchManagers": [
         "dockerfile"
       ],
-      "groupName": "docker base images"
+      "groupName": "docker base images",
+      "semanticCommitType": "fix"
     },
     {
       "matchDepNames": [
         "go",
         "golang"
       ],
-      "groupName": "go toolchain"
+      "groupName": "go toolchain",
+      "semanticCommitType": "fix"
     }
   ]
 }
