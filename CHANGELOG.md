@@ -5,6 +5,13 @@
 
 * update records in place using old record ID ([0ae5405](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/commit/0ae54056d9655072ca89c27cfc488411b0993c7f))
 
+## [1.0.7](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/compare/v1.0.6...v1.0.7) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** release on base image and Go toolchain updates ([57ac051](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/commit/57ac051dbd694a2a6d8a889443a390ac9fd225a9))
+
 ## [1.0.6](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/compare/v1.0.5...v1.0.6) (2026-11-01)
 
 
