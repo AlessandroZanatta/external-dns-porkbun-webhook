@@ -5,6 +5,13 @@
 
 * update records in place using old record ID ([0ae5405](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/commit/0ae54056d9655072ca89c27cfc488411b0993c7f))
 
+## [1.0.8](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/compare/v1.0.7...v1.0.8) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update alpine docker tag to v3.25 ([#52](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/issues/52)) ([51393bd](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/commit/51393bd2e8aa5ba3cb74904d3b35886691598f9c))
+
 ## [1.0.7](https://github.com/AlessandroZanatta/external-dns-porkbun-webhook/compare/v1.0.6...v1.0.7) (2026-12-03)
 
 
